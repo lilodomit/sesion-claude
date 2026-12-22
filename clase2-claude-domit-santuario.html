@@ -326,34 +326,30 @@ Con eso, créame un tablero visual con: ocupación y tarifa promedio por mes y p
         <h3>Ejercicio 02 · Enséñale a repetirlo</h3>
         <span class="badge free">🆓 gratis · 25 min</span>
       </div>
-      <p class="module-goal"><b>Objetivo:</b> que lo que hiciste en el Ejercicio 1, o una tarea que repites cada semana, ya no se lo tengas que explicar otra vez.</p>
+      <p class="module-goal"><b>Objetivo:</b> salir de la clase con una skill de una tarea real que repites cada semana, para no tener que explicársela otra vez a Claude.</p>
 
       <p style="font-size:15px;color:var(--ink-soft);">Una <b>skill</b> es un instructivo que le das a Claude una sola vez: cómo haces una tarea, con qué información y cómo quieres el resultado. Queda guardada en tu cuenta, y cada vez que le pidas esa tarea, Claude la usa para hacerla igual. Es la diferencia entre explicarle todo a alguien nuevo cada lunes, y que ya sepa cómo se hace.</p>
 
-      <div class="level">
-        <div class="level-head"><span class="level-tag">Camino A</span><h4>Convierte tu tablero en una skill</h4></div>
-        <p class="level-desc">Sigue en el mismo chat del Ejercicio 1, para que Claude use lo que ya hicieron juntos.</p>
-        <p class="prompt-label">Prompt · crear la skill</p>
-        <div class="prompt">Quiero que conviertas lo que hicimos en este chat en una skill: cada vez que te suba estos reportes, límpialos igual, arma el mismo tablero y dime qué cambió contra la vez anterior. Antes de crearla, hazme las preguntas que necesites, una por una. Después créala para que la pueda guardar.<button class="copy" onclick="copyPrompt(this)">Copiar</button></div>
-      </div>
+      <div class="note"><b style="color:var(--ink);">Primero te lo enseño.</b> En mi pantalla convierto el tablero del Ejercicio 1 en una skill, para que veas cómo se ve antes de hacer la tuya. Tú vas a hacer una de algo real de tu trabajo, que sí vas a volver a usar.</div>
 
       <div class="level">
-        <div class="level-head"><span class="level-tag l2">Camino B</span><h4>Una tarea que tú repites</h4></div>
-        <p class="level-desc">Si prefieres, elige algo de tu trabajo que haces cada semana, por ejemplo una idea de tu lista de la clase pasada. Como esta es tu tarea real, hazla <b>dentro de tu proyecto</b> (si lo tienes), para que Claude use lo que ya sabe de ti y de tu área.</p>
-        <p class="prompt-label">Prompt · tu propia skill</p>
-        <div class="prompt">Quiero crear una skill para [la tarea que repites]. Hazme preguntas, una por una, sobre cómo la hago hoy, qué información uso y cómo quiero el resultado. Después créala para que la pueda guardar.<button class="copy" onclick="copyPrompt(this)">Copiar</button></div>
+        <div class="level-head"><span class="level-tag">Paso 1</span><h4>Encuentra tu tarea y que Claude te entreviste</h4></div>
+        <p class="level-desc">Hazlo <b>dentro de tu proyecto</b> (si lo tienes), para que Claude use lo que ya sabe de ti y tu lista de ideas de la clase pasada. Si no tienes proyecto, abre un chat nuevo y sube tu documento de contexto.</p>
+        <p class="prompt-label">Prompt · tu skill</p>
+        <div class="prompt">Con lo que sabes de mí y de mi trabajo, propónme 3 tareas que repito cada semana y que convendría convertir en una skill: reportes, respuestas, seguimientos. Yo elijo una. Luego hazme máximo 5 preguntas, una por una, sobre cómo la hago hoy y cómo quiero el resultado, y créala para que la pueda guardar.<button class="copy" onclick="copyPrompt(this)">Copiar</button></div>
         <details class="help">
-          <summary>Ideas de tareas por equipo</summary>
+          <summary>¿No se te ocurre cuál? Ideas por equipo</summary>
           <p class="level-desc"><b>Michel Domit:</b> el reporte semanal de tu tienda, responder a un cliente que quiere cambio o garantía, la descripción de un producto nuevo para la tienda en línea, el correo de seguimiento a un comprador de departamental.</p>
           <p class="level-desc"><b>El Santuario:</b> responder reseñas de huéspedes, el correo de confirmación de una reservación, la propuesta para un evento o grupo, el menú o la recomendación del día para huéspedes.</p>
         </details>
+        <div class="note amber">Si tu cuenta es gratis y ya vas cerca del límite después del Ejercicio 1, quédate con las 3 propuestas y la entrevista, y crea la skill cuando se te reinicie el uso.</div>
       </div>
 
       <div class="level">
-        <div class="level-head"><span class="level-tag all">Al final</span><h4>Guárdala y pruébala</h4></div>
+        <div class="level-head"><span class="level-tag l2">Paso 2</span><h4>Guárdala y pruébala</h4></div>
         <ol class="flow">
           <li><span class="arrow">1</span> <span>Cuando Claude termine, guarda la skill con el botón que aparece en su respuesta. Quedan en <a class="lnk" href="https://claude.ai/customize/skills" target="_blank" rel="noopener">tu lista de skills</a>, donde puedes revisar que esté encendida.</span></li>
-          <li><span class="arrow">2</span> <span>Abre un <b>chat nuevo</b> y pídele la tarea sin explicarle nada. Por ejemplo: "Aquí están los reportes de esta semana" o "Responde esta reseña".</span></li>
+          <li><span class="arrow">2</span> <span>Abre un <b>chat nuevo</b> y pídele la tarea sin explicarle nada. Por ejemplo: "Aquí está el reporte de esta semana" o "Responde esta reseña".</span></li>
           <li><span class="arrow">3</span> <span>Fíjate que lo hace igual que antes. Si algo no te gusta, pídele que ajuste la skill y vuélvela a guardar.</span></li>
         </ol>
       </div>
